@@ -4,7 +4,6 @@
 	"bundledWebRuntime": false,
 	"npmClient": "npm",
 	"webDir": "www",
-	"CAPACITOR_ANDROID_STUDIO_PATH": "/home/bob/android-studio/bin/studio.sh",
 	"plugins": {
 		"SplashScreen": {
 			"launchShowDuration": 3000,
